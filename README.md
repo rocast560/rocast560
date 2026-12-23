@@ -1,1 +1,1 @@
-![ASCII portrait of Roberto Castro (@rocast560). B.S. in Computer Engineering at Cal Poly Pomona, expected May 2028. Focus on security engineering. Toolkit includes Python, C, C++, Rust, Luau, Ghidra, Coverity, PostgreSQL and RabbitMQ. Projects include a QEMU hardware emulator generator, struct recovery in binaries with PyGhidra and the NGCP ground control station. Hobbies include rock climbing, surfing and building games in Roblox Studio.](./profile.webp)
+
